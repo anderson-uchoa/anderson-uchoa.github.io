@@ -1,7 +1,89 @@
+@article{pereira2027women,
+  title={Women’s experiences and confidence in ICT education: an empirical study with 402 undergraduate students in Brazil},
+  author={Pereira Souza, Angelica and Dias Canedo, Edna and Uch{\^o}a, Anderson and Alves Pereira, Juliana and Pinto Pereira, Claudia and LO Bastos, Igor and Rocha, Larissa},
+  journal={Empirical Software Engineering},
+  volume={32},
+  number={2},
+  pages={68},
+  year={2027},
+  publisher={Springer},
+  doi={10.1007/s10664-026-10992-3},
+  url={https://doi.org/10.1007/s10664-026-10992-3},
+  abstract={Gender inequality remains a persistent issue in Information and Communication Technology (ICT) education. Although women represent less than 18\% of ICT undergraduates in Brazil, most prior studies have focused on industry settings or early outreach, leaving a limited understanding of how undergraduate women perceive and experience inequality during their academic journey. This study investigates the perceptions of women undergraduate students in ICT programs in Brazil, aiming to identify the factors that influence their confidence, participation, and persistence, as well as the strategies that can support their permanence in the field. We conducted a large-scale survey with 402 women from 19 Brazilian states and Federal District enrolled in diverse ICT courses. Given the voluntary recruitment strategy through academic and online networks, the sample primarily reflects the experiences of women who remained engaged in ICT programs and were reachable through these dissemination channels. Survey data were analyzed using complementary quantitative and qualitative techniques. Closed-ended questions were examined through statistical analyses, while open-ended responses were analyzed using grounded theory procedures. Notice that our findings may underestimate challenges faced by women who silently disengaged, transferred, or dropped out before being reached by the survey. The findings indicate that participants frequently reported discriminatory practices from both peers and professors, including interruptions in class, sexist jokes, and underestimation of their technical abilities. More than 90\% of participants perceived that gender stereotypes and lack of representation negatively affected their confidence and self-esteem, often leading to disengagement or course dropout. Greater exposure to women professors showed a statistically significant ordered association with participants' comfort expressing opinions in their presence. Additionally, students highlighted strategies to boost confidence, such as mentorship programs, support groups, and institutional policies against harassment. Women's underrepresentation in ICT programs is reinforced by systemic barriers that manifest in academic environments, generating isolation, alienation, and mistrust. These challenges are not isolated incidents but reflect deep-rooted sociocultural biases. Addressing them requires concrete institutional actions that promote safe, inclusive, and supportive learning environments, thereby strengthening women's confidence and persistence in ICT education.}
+}
+
+@inproceedings{sun2027gpu,
+  title={From GPU to TPU with Coding Agents: What Works, What Fails, and What It Costs?},
+  author={Sun, Hui and Uch{\^o}a, Anderson and Assun{\c{c}}{\~a}o, Wesley KG},
+  booktitle={IEEE/ACM 49th International Conference on Software Engineering: Software Engineering in Practice},
+  year={2027},
+  url={https://arxiv.org/abs/2610.34422},
+  abstract={A coding agent can migrate a machine learning workload, report success, and still change how the model trains. Rising compute costs, limited accelerator capacity, and vendor dependence are pushing organizations toward alternatives to graphics processing units (GPUs); a key question is whether agent-generated migrations to tensor processing units (TPUs) can be trusted and at what cost. We build a dataset of 148 PyTorch ML research projects and use Claude Code to migrate ten of them from NVIDIA GPUs to Google Cloud TPUs. We independently assess whether each migration runs, preserves numerical behavior, executes on the intended hardware, maintains the project's goal, and delivers acceptable performance. We also examine failures, human effort, and costs. Eight projects meet our project-goal criterion, and migrations require 2.4 human interventions on average. Of 70 execution attempts, 53 fail (76\%), and 26 of these failures (49\%) raise no error. The most frequent cause is repeated compilation and other execution inefficiencies, while interactions with third-party libraries can silently change the computation: in one four-chip migration, the agent reports success despite a change in gradient clipping that reduces accuracy from 86.53\% to 84.89\%. Execution costs vary widely: in one workload, TorchTPU, a PyTorch execution backend for TPUs, trains 1.86 times faster and 25\% cheaper per run than the GPU. For practitioners, these findings motivate independent reference runs, verification under the intended hardware configuration, and workload-specific acceptance and stopping criteria that account for both computational and human costs.}
+}
+
+@inproceedings{morgado2027safe,
+  title={Safe or Up-to-Date? Measuring how API Evolution Intersects with Security in AI Ecosystems},
+  author={Morgado, Kau{\^e} and Leal, Nalbert and Correia, Jo{\~a}o and Garcia, Alessandro and Rocha, Haniel and Cacho, Nelio and Barbosa, Vinicius and Mesquita, Eric and Uch{\^o}a, Anderson},
+  booktitle={2027 IEEE/ACM 6th International Conference on AI Engineering -- Software Engineering for AI (CAIN)},
+  year={2027},
+  abstract={Integrating Large Language Models (LLMs) and agentic frameworks into software systems introduces volatile API dependencies and asynchronous execution paths. Unlike traditional software, AI-enabled systems must continuously adapt to rapid SDK deprecations and shifting model interfaces, where compatibility maintenance frequently intersects with security-related changes. In this paper, we present an exploratory empirical study of security and compatibility maintenance across 592 open-source repositories (370 traditional and 222 AI-integrated) from the AIDev dataset. We analyze 240 Pull Requests (PRs) stratified into a random broad baseline (200 PRs) and a lexicon-enriched targeted sample (40 PRs), constructing a blinded human-annotated dataset and benchmarking a zero-shot LLM triage pipeline. In RQ1, we show that top open-weight models (\texttt{qwen-2.5-72b-instruct}) match proprietary models (\texttt{grok-4.7}) on primary ISO/IEC 25010 classification and outperform \texttt{gpt-4o-mini} on binary security and compatibility triage, offering a viable candidate for self-hosted PR review. However, models struggle to bound secondary quality impacts and frequently collapse specific interface contract breaks into generic \texttt{api alignment} labels. In RQ2, traditional PRs emphasize backward compatibility and input validation, whereas AI-integrated repositories exhibit higher exploratory shares of deprecation updates and concurrency or memory-state fixes across dedicated AI/agent SDKs and polyglot host applications. In RQ3, while repository-level baseline streams show no positive statistical association between security and compatibility, qualitative compound PRs pair interface updates directly with race-condition and input-validation fixes. Crucially, single-pass zero-shot LLMs miss nearly 88\% of true compound PR instances (achieving only 12.1\% paired compound recall and flagging 3.7\% vs. 27.5\% overall) because they collapse predictions to a single concern in 85\% of compound evaluations. This single-intent saturation motivates designing decoupled, single-concern prompting pipelines for automated CI/CD review.}
+}
+
+@inproceedings{uchoa2027same,
+  title={Same Workflow, Different Representation: Effects on LLM-Based GitHub Actions Smell Detection},
+  author={Uch{\^o}a, Anderson and Souza, Jhefferson and {\'A}vila, Emanuel and Sun, Hui and Gheyi, Rohit and Assun{\c{c}}{\~a}o, Wesley},
+  booktitle={2027 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
+  year={2027},
+  abstract={Large language models analyze software artifacts through textual inputs, yet representation is often treated as a preprocessing choice rather than as an experimental factor. It remains unclear whether exposing the same software artifact through different lexical, structural, or relational representations changes LLM-based analysis. We investigate this question in the context of GitHub Actions configuration-smell detection. We operationalize 19 smells and construct a manually validated ground truth of 1,710 balanced (workflow, smell) pairs. We introduce \textsc{GHA2Rep}, which derives two GitHub Actions-specific representations from the same parsed workflow: a Construct Tree that exposes workflow hierarchy and scope, and a Semantic Graph that exposes structural and semantic relations among workflow constructs. We compare Raw YAML, both derived representations, and two hybrid conditions that combine Raw YAML with each representation. We evaluate these five representation conditions across five LLMs -- GPT-OSS 20B, DeepSeek V4 Flash, Gemma 4 31B, Ministral 14B, and GPT-5.6 Luna -- with three independent executions, corresponding to 128,250 planned executions. We find that representation effects are strongly model- and smell-dependent. Across models, the F1 range between input conditions varies from 0.5 to 10.1 percentage points, and no representation performs best universally. The Semantic Graph achieves the highest average F1 (79.2\%), but all non-baseline representations increase computational cost, and richer inputs do not consistently improve effectiveness. Context-dependent smells show greater average representation sensitivity than localized smells, with average F1 ranges of 6.6 vs. 3.9 percentage points. Moreover, similar aggregate effectiveness can conceal substantially different sets of recovered and introduced errors, with changes driven primarily by false-negative transitions. These results show that representation should be controlled, reported, and empirically validated alongside other experimental settings in LLM-based software analysis.}
+}
+
+@inproceedings{patricio2027gaze,
+  title={Do Gaze-Derived Weights Improve Code Smell Detection? A Conceptual Replication of EyeMulator},
+  author={Patr{\'\i}cio, M{\'a}rio and Eufr{\'a}sio, Silas and Soares, Igor and Uch{\^o}a, Anderson and Pereira, Juliana Alves},
+  booktitle={2027 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)},
+  year={2027},
+  abstract={EyeMulator fine-tunes code language models with token weights and a preference objective derived from developers' eye movements, and reports gains on generative code tasks. We investigate the transferability of gaze-weighted training to code smell detection, reporting a negative result through a conceptual replication of EyeMulator. We conceptually replicate EyeMulator on four Java code smells from MLCQ, with gaze recorded while developers judged code smells, and ask whether any gain comes from the gaze content or from the training procedure that carries it. We fine-tune DeepSeek-Coder-1.3B with LoRA over three seeds and two class distributions, natural and balanced, in three arms. These are a baseline with uniform token weights, EyeMulator, and RANDOM, a control that keeps EyeMulator's objective and gaze-derived scan path but draws the weights at random from the same range. On the natural split, EyeMulator reaches a Matthews correlation coefficient (MCC) of 0.531, against 0.525 for RANDOM and 0.522 for the baseline. Exploratory equivalence tests with a post hoc margin of $\pm0.05$ MCC support equivalence of EyeMulator and RANDOM in the primary comparisons, and no per-smell difference between them is distinguishable from zero. The scan path covers a median of three code tokens per example, because its budget was estimated on whole files far longer than our snippets, while the weight of the output label moves MCC more than any gaze setting. For a 1.3B model with a single gaze prior shared by all smells, gaze-derived weights add nothing measurable over random ones, and the length of the gaze stimuli emerges as a condition the method depends on.}
+}
+
+@article{lima2026riskguard,
+  title={RiskGuard: a card-based serious game for enhancing education on security patterns and software vulnerabilities in web systems},
+  author={Lima, Tau{\~a} and Patr{\'\i}cio, Jos{\'e} M{\'a}rio and Gon{\c{c}}alves, Arielly and Franco, Artur and Uch{\^o}a, Anderson},
+  journal={Software Quality Journal},
+  volume={34},
+  number={4},
+  pages={63},
+  year={2026},
+  publisher={Springer},
+  doi={10.1007/s11219-026-09799-8},
+  url={https://doi.org/10.1007/s11219-026-09799-8},
+  abstract={Software security education is still insufficiently addressed in many undergraduate computing curricula. Programs often emphasize attack-oriented activities rather than secure design practices, leaving future developers with limited skills to identify and mitigate vulnerabilities. Active learning approaches, such as serious games, offer opportunities to foster engagement and practical understanding of secure development concepts. We aim to design and evaluate RiskGuard, a card-based serious game that supports the teaching of software vulnerabilities and security patterns, investigating its impact on students' knowledge, intrinsic motivation, and learning experience. We conducted a controlled experiment with 32 undergraduate students from Systems Analysis and Development (SAD) and Information Security (IS) programs. Participants were assigned to either a traditional lecture or a lecture followed by a RiskGuard session. Learning and motivation were assessed using a Knowledge Assessment Questionnaire and the Intrinsic Motivation Inventory (IMI), complemented by qualitative feedback. Our results indicate that RiskGuard supported concept reinforcement and increased students' engagement and intrinsic motivation, although it did not outperform lecture-only instruction in immediate knowledge-assessment scores. RiskGuard shows potential as a complementary educational tool for promoting secure software design through game-based learning. This study contributes (i) the design and open resources of RiskGuard, (ii) empirical evidence on its learning and motivational effects, and (iii) insights for integrating serious games into cybersecurity and software engineering education.}
+}
+
+@article{uchoa2026gha,
+  title={GHA-SmellFix: Taking Action with Agentic LLMs for Detecting and Refactoring GitHub Actions Workflow Smells},
+  author={Uch{\^o}a, Anderson and Souza, Jhefferson and {\'A}vila, Emanuel and Silva, Gabriel and Lira, Kevin and Sun, Hui and Ara{\'u}jo, Nelson and Cordeiro, Arthur and Gheyi, Rohit and Assun{\c{c}}{\~a}o, Wesley},
+  journal={arXiv preprint arXiv:2611.14963},
+  year={2026},
+  url={https://arxiv.org/abs/2611.14963},
+  abstract={Continuous integration and continuous delivery workflows are key artifacts in software projects. In GitHub Actions, they encode build, test, release, deployment, and security automation in YAML. These workflows contain configuration smells affecting security, reliability, maintainability, or operational stability. Existing approaches are mostly rule-based, with rules hard to create and evolve, and typically report findings without fixes. Agentic LLM pipelines can combine contextual detection, transformation selection, and patch generation. Specialized agents can gate refactoring on positive detection verdicts, potentially avoiding unnecessary changes, but it is unclear whether decomposition improves effectiveness or mainly changes overhead. We present GHA-SmellFix, an agentic LLM pipeline for detecting and refactoring GitHub Actions workflow smells. We compare two designs: Joint, where one agent detects and refactors, and Decomposed, where separate agents detect and then refactor. We operationalize 19 smells from an existing catalog with explicit detection criteria, refactoring expectations, exclusion rules, and safety checks, and curate a ground truth of 1,710 (workflow, smell) pairs. We evaluate the designs with four LLMs (GPT-5.4-nano, Gemini 3.5 Flash, Claude Haiku 4.5, and DeepSeek V4 Flash) on 570 sampled pairs. Results show that decomposition does not universally improve patch quality; its main benefit is controlling when patch generation is attempted. It helps models prone to missing smells and can reduce overhead by gating patches. Once a smell is correctly detected, clean refactoring is generally effective, making detection the main end-to-end bottleneck. However, false positives can trigger unnecessary edits to execution-relevant constructs. Practical CI/CD agents thus need reliable abstention and construct-aware validation alongside patch generation.}
+}
+
+@article{gheyi2026decision,
+  title={Decision Models for Definition-Driven GitHub Actions Workflow Smell Detection},
+  author={Gheyi, Rohit and Uch{\^o}a, Anderson and Assun{\c{c}}{\~a}o, Wesley and Sousa, Francisco and Fonseca, Baldoino and Ribeiro, M{\'a}rcio},
+  journal={arXiv preprint arXiv:2611.31421},
+  year={2026},
+  url={https://arxiv.org/abs/2611.31421},
+  abstract={GitHub Actions workflows automate continuous integration and delivery (CI/CD), and workflow smells are recurring configuration patterns that may weaken security, hinder maintenance, or waste resources. Extending static analyzers to new smells requires encoding constructs, applicability conditions, and exceptions in detection rules. We investigate definition-driven detection, in which models assess workflows against reusable natural-language smell definitions, focusing on decision-oriented models that return scores for bounded questions. We compare them with generative models and a static analyzer, and examine their score reliability, repeatability, and robustness. We evaluate three decision-oriented and two generative configurations on 1,710 manually validated workflow-smell pairs covering 19 smells, 903 workflows, and 559 repositories. Effectiveness depends strongly on the decision policy: JEV 1.13 achieves 79.69\% micro-F1 at threshold 0.5 and 85.43\% with thresholds selected on separate repository folds, but global thresholds selected on the benchmark lower micro-F1 on a historical comparison set. Generative GPT-6 LUNA achieves comparable effectiveness on the pairs it classifies but leaves 247 unresolved. Repeatability does not ensure robustness: two decision models agree across three identical-input runs yet change more than 3\% of their predictions after label-preserving transformations, despite nearly unchanged aggregate F1. On 46 reconstructed workflows, a static analyzer outperforms JEV 1.13 (87.8\% versus 76.4\% micro-F1). With a median latency of 0.675 seconds per workflow and about US\$0.22 in API charges for the benchmark, JEV 1.13 makes frequent model-assisted checks operationally plausible, but deployment requires validated decision policies, and effectiveness on new criteria remains to be evaluated.}
+}
+
 @article{uchoa2026mixedmethods,
   author  = {Italo Uchoa and Denis Sousa and Pedro Maia and Anderson Uch{\^o}a and Chaiyong Ragkhitwetsagul and S{\'a}vio Freire and Matheus Paixao},
   title   = {A Mixed-Methods Study on the Lifecycle of Code Clones in Code Review: Understanding Developer Decision on Clone Retention and Removal},
   journal = {Journal of Software Engineering Research and Development},
+  volume  = {14},
+  number  = {1},
+  pages   = {561--576},
   year    = {2026},
   abstract = {The Modern Code Review (MCR) process is iterative and asynchronous, enabling early identification of several issues during software development. Overall, code review consists of inspecting code before merging it into the codebase. Code clones are code fragments that are copied and reused across different (or the same) codebases, often with minor changes. Developers must be aware of code clones in their projects, as issues in a cloned fragment can propagate to all related clones, significantly impacting the project's maintainability. Nevertheless, there remains a gap in research on the presence and behavior of code clones during code review. By leveraging the CROP dataset (over 28k code reviews and 80k revisions) and the Siamese clone detector, we identified 27,656 relevant code clones that underwent code review across 6 software systems. A manual validation of a representative sample indicated a predominance of Type-I (46.74\%) and Type-III (45.3\%) clones. Based on the clones' lifecycle within the review, we categorized the reviews into Single and Recurring, depending on whether the clones are introduced and/or removed during the review process. We identified 224 reviews for which clones appear in a single review (Single) and 1,258 reviews for which clones appear in multiple revisions (Recurring). To deepen the analysis, we introduced two metrics, \textit{Duration} and \textit{Distance}, to assess how clones are introduced or removed during the review. We observed that, on average, clones are often introduced at the beginning of the code review, commonly surviving the review process and being merged into the codebase. To extend the lifecycle analysis, we also conducted a qualitative analysis of a stratified sample of code reviews, investigating whether developers discuss code clones during review and the reasons why clones are removed or retained. We observed that reviews with explicit discussions about code clones are more likely to occur when the clone is not merged. In particular, among the 315 sampled reviews, 10 of the 11 reviews discussing clones in the context of refactoring (90.9\%) involved cases where the clone was not merged. In contrast, 5 of the 7 reviews with \textit{Unjustified / Unclear Cloning} discussions (71.4\%) involved clones that were merged. Given the limited number of clone-related discussions, these observations should be interpreted as exploratory rather than conclusive evidence.}
 }
@@ -66,23 +148,7 @@ abstract  = {The emotional state of team members has a critical impact on produc
 }
 
 
-@inproceedings{uchoa2025clones,
-  author = {Italo Uchoa and Denis Sousa and Matheus Paixao and Pedro Maia and Anderson Uchôa and Chaiyong Ragkhitwetsagul},
-  title = {An Exploratory Study on the Lifecycle of Code Clones during Code Review},
-  booktitle = {Proceedings of the 39th Brazilian Symposium on Software Engineering (SBES), 2025, Recife, Pernambuco, Brazil, September 22--26 2025},
-  location = {Recife/PE},
-  year = {2025},
-  keywords = {},
-  issn = {2833-0633},
-  pages = {293--303},
-  publisher = {SBC},
-  address = {Porto Alegre, RS, Brasil},
-  doi = {10.5753/sbes.2025.9930},
-  url = {https://sol.sbc.org.br/index.php/sbes/article/view/37007},
-}
-
-
-@inproceedings{uchoa2025clones,
+@inproceedings{uchoa2025clonessbqs,
   author = {Italo Uchoa and Denis Sousa and Matheus Paixao and Pedro Maia and Anderson Uchôa and Chaiyong Ragkhitwetsagul},
   title = {Exploring Code Clone Behavior in Modern Code Review},
   booktitle = {Anais do XXIV Simpósio Brasileiro de Qualidade de Software},
@@ -100,7 +166,7 @@ abstract  = {The emotional state of team members has a critical impact on produc
 }
 
 
-@inproceedings{cbsoft_estendido,
+@inproceedings{canuto2025unconscious,
   author = {Theo Canuto and Júlia Azevedo and Jessica Ribas and Anderson Uchôa and Larissa Rocha and Juliana Pereira},
   title = {Unconscious Bias and Perceived Discrimination by Tech Professionals in Brazil},
   booktitle = {Anais Estendidos do XVI Congresso Brasileiro de Software: Teoria e Prática},
@@ -233,7 +299,7 @@ abstract  = {The emotional state of team members has a critical impact on produc
   pages={299–319}
 }
 
-@inproceedings{cbsoft_estendido,
+@inproceedings{pinheiro2025measuring,
   author = {Darwin Pinheiro and Carla Bezerra and Anderson Uchôa},
   title = {Measuring Trivial and Non-Trivial Refactoring: A Predictive Analysis and Index Proposal},
   booktitle = {Anais Estendidos do XVI Congresso Brasileiro de Software: Teoria e Prática},
