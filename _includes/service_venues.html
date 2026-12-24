@@ -1,0 +1,36 @@
+{% comment %}
+  Groups service entries by venue acronym (the text inside the last parentheses
+  of `name`) and renders one card per venue, with one row per role and the
+  years as chips. Usage: {% include service_venues.html items=some_list %}
+{% endcomment %}
+{% assign groups = include.items | group_by_exp: "i", "i.name | split: '(' | last | split: ')' | first" %}
+<div class="srv-venues">
+{% for g in groups %}
+	{% assign first = g.items | first %}
+	{% assign full = first.name | split: " (" | first %}
+	{% assign w0 = full | split: " " | first %}
+	{% assign c0 = w0 | slice: 0 %}
+	{% assign roman = w0 | remove: "I" | remove: "V" | remove: "X" | remove: "L" | remove: "C" %}
+	{% assign strip_w0 = false %}
+	{% if "0123456789" contains c0 %}{% assign strip_w0 = true %}{% endif %}
+	{% if roman == "" %}{% assign strip_w0 = true %}{% endif %}
+	{% if "First Second Third Fourth Fifth Sixth Seventh Eighth Ninth Tenth" contains w0 %}{% assign strip_w0 = true %}{% endif %}
+	{% if strip_w0 %}{% assign full = full | remove_first: w0 | strip %}{% endif %}
+	{% assign roles = g.items | group_by: "role" %}
+	{% assign awards = g.items | where_exp: "x", "x.award" %}
+	{% assign role_list = "" %}{% for r in roles %}{% assign role_list = role_list | append: " " | append: r.name %}{% endfor %}
+	<article class="srv-venue" data-roles="{{ role_list | strip }}">
+		<div class="srv-venue-head">
+			<span class="srv-venue-acr">{{ g.name | strip | escape }}</span>
+			{% for a in awards %}<span class="srv-award"><i class="icon-star" aria-hidden="true"></i> {{ a.award | escape }} {{ a.year }}</span>{% endfor %}
+		</div>
+		<p class="srv-venue-name">{{ full | escape }}</p>
+		{% for r in roles %}
+		<div class="srv-venue-role">
+			<span class="srv-role srv-role--{{ r.name }}">{{ t.services.roles[r.name] | default: r.name }}</span>
+			<span class="srv-years">{% for x in r.items %}<span class="srv-year">{{ x.year }}</span>{% endfor %}</span>
+		</div>
+		{% endfor %}
+	</article>
+{% endfor %}
+</div>

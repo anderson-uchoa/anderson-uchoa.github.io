@@ -1,0 +1,128 @@
+{% assign srv = site.data.services %}
+{% assign intl = srv.conferences.international %}
+{% assign br = srv.conferences.brazilian %}
+{% assign intl_groups = intl | group_by_exp: "i", "i.name | split: '(' | last | split: ')' | first" %}
+{% assign br_groups = br | group_by_exp: "i", "i.name | split: '(' | last | split: ')' | first" %}
+{% assign venue_count = intl_groups.size | plus: br_groups.size %}
+{% assign participation_count = intl.size | plus: br.size | plus: srv.organization.size %}
+{% assign all_entries = intl | concat: br | concat: srv.organization %}
+{% assign since = all_entries | map: "year" | sort | first %}
+{% assign awards = all_entries | where_exp: "x", "x.award" %}
+
+<main class="site-main">
+	<div class="site-container">
+
+		<section class="page-header-section">
+			<h1>{{ t.services.title }}</h1>
+			<p>{{ t.services.subtitle }}</p>
+		</section>
+
+		<!-- Numbers -->
+		<div class="award-summary">
+			<div class="award-summary-item">
+				<span class="award-summary-icon"><i class="icon-calendar" aria-hidden="true"></i></span>
+				<span class="award-summary-count">{{ venue_count }}</span>
+				<span class="award-summary-label">{{ t.services.stat_venues }}</span>
+			</div>
+			<div class="award-summary-item">
+				<span class="award-summary-icon"><i class="icon-group" aria-hidden="true"></i></span>
+				<span class="award-summary-count">{{ participation_count }}</span>
+				<span class="award-summary-label">{{ t.services.stat_participations }}</span>
+			</div>
+			<div class="award-summary-item">
+				<span class="award-summary-icon"><i class="icon-book" aria-hidden="true"></i></span>
+				<span class="award-summary-count">{{ srv.journals | size }}</span>
+				<span class="award-summary-label">{{ t.services.summary_journals }}</span>
+			</div>
+			<div class="award-summary-item">
+				<span class="award-summary-icon"><i class="icon-time" aria-hidden="true"></i></span>
+				<span class="award-summary-count">{{ since }}</span>
+				<span class="award-summary-label">{{ t.services.stat_since }}</span>
+			</div>
+		</div>
+
+		<!-- Highlights: TPC chair + distinctions -->
+		<div class="srv-highlights">
+			<div class="srv-highlight">
+				<span class="srv-highlight-icon"><i class="icon-trophy" aria-hidden="true"></i></span>
+				<div>
+					<p class="srv-highlight-title">{{ t.services.roles.chair }}</p>
+					<p class="srv-highlight-sub">
+						{% for item in srv.organization %}{% assign acr = item.name | split: '(' | last | split: ')' | first %}<strong>{{ acr }}</strong> {{ item.year }}{% unless forloop.last %} · {% endunless %}{% endfor %}
+					</p>
+				</div>
+			</div>
+			{% for a in awards %}
+			{% assign acr = a.name | split: '(' | last | split: ')' | first %}
+			<div class="srv-highlight">
+				<span class="srv-highlight-icon"><i class="icon-star" aria-hidden="true"></i></span>
+				<div>
+					<p class="srv-highlight-title">{{ a.award | escape }}</p>
+					<p class="srv-highlight-sub"><strong>{{ acr }}</strong> {{ a.year }} · {{ t.services.roles[a.role] }}</p>
+				</div>
+			</div>
+			{% endfor %}
+		</div>
+
+		<!-- Conferences & workshops, grouped by venue -->
+		<div class="content-section">
+			<div class="srv-section-head">
+				<h2 class="section-title"><i class="icon-group" aria-hidden="true"></i> {{ t.services.section_conferences }}</h2>
+				<div class="srv-filters" role="group" aria-label="{{ t.services.filter_label }}">
+					<button type="button" class="srv-filter is-active" data-role="">{{ t.services.filter_all }}</button>
+					{% for r in t.services.filter_roles %}
+					<button type="button" class="srv-filter" data-role="{{ r }}">{{ t.services.roles[r] }}</button>
+					{% endfor %}
+				</div>
+			</div>
+
+			<h3 class="service-subsection-title"><i class="icon-globe" aria-hidden="true"></i> {{ t.services.intl_title }} <span class="srv-sub-count">· {{ intl_groups.size }} {{ t.services.venues_word }}</span></h3>
+			{% include service_venues.html items=intl %}
+
+			<h3 class="service-subsection-title srv-sub-spaced"><i class="icon-flag" aria-hidden="true"></i> {{ t.services.br_title }} <span class="srv-sub-count">· {{ br_groups.size }} {{ t.services.venues_word }}</span></h3>
+			{% include service_venues.html items=br %}
+
+			<p class="srv-empty" hidden>{{ t.services.filter_empty }}</p>
+		</div>
+
+		<!-- Journals -->
+		<div class="content-section">
+			<h2 class="section-title"><i class="icon-book" aria-hidden="true"></i> {{ t.services.section_journals }}</h2>
+			<p class="srv-journals-intro">{{ t.services.journals_text }}</p>
+			<div class="srv-journals">
+				{% for journal in srv.journals %}
+				{% assign j_acr = journal | split: '(' | last | split: ')' | first %}
+				{% assign j_name = journal | split: ' (' | first %}
+				<div class="srv-journal"><span class="srv-journal-acr">{{ j_acr | escape }}</span><span class="srv-journal-name">{{ j_name | escape }}</span></div>
+				{% endfor %}
+			</div>
+		</div>
+
+	</div>
+</main>
+
+<script>
+(function () {
+	var buttons = document.querySelectorAll('.srv-filter');
+	var cards = document.querySelectorAll('.srv-venue');
+	var empty = document.querySelector('.srv-empty');
+	buttons.forEach(function (btn) {
+		btn.addEventListener('click', function () {
+			var role = btn.getAttribute('data-role');
+			buttons.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+			var shown = 0;
+			cards.forEach(function (card) {
+				var match = !role || (' ' + card.getAttribute('data-roles') + ' ').indexOf(' ' + role + ' ') !== -1;
+				card.hidden = !match;
+				if (match) shown++;
+			});
+			document.querySelectorAll('.srv-venues').forEach(function (grid) {
+				var visible = grid.querySelectorAll('.srv-venue:not([hidden])').length;
+				grid.hidden = visible === 0;
+				grid.previousElementSibling.hidden = visible === 0;
+			});
+			if (empty) empty.hidden = shown !== 0;
+		});
+	});
+}());
+</script>

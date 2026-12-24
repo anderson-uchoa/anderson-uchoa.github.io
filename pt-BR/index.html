@@ -37,14 +37,14 @@ lang: pt-BR
 							</p>
 							<p class="home-id-email">
 								<i class="icon-envelope" aria-hidden="true"></i>&nbsp;andersonuchoa [at] ufc.br
-								<button class="copy-email-btn" data-email="andersonuchoa@ufc.br" title="Copiar e-mail" aria-label="Copiar e-mail">&#x2398;</button>
+								<button class="copy-email-btn" data-email="andersonuchoa@ufc.br" title="Copiar e-mail" aria-label="Copiar e-mail"><i class="icon-copy" aria-hidden="true"></i></button>
 							</p>
 							<div class="home-id-social">
-								<a href="https://scholar.google.com.br/citations?user=_bwg28kAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="Google Scholar"><i class="icon-graduation-cap" aria-hidden="true"></i> Scholar</a>
+								<a href="https://scholar.google.com.br/citations?user=_bwg28kAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="Google Scholar"><i class="icon-scholar" aria-hidden="true"></i> Scholar</a>
 								<a href="https://orcid.org/0000-0002-6847-5569" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="ORCID"><span class="orcid-social">iD</span> ORCID</a>
 								<a href="https://dblp.uni-trier.de/search/publ?q=author:Anderson_G._Uch%C3%B4a:" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="DBLP"><i class="icon-book" aria-hidden="true"></i> DBLP</a>
 								<a href="https://www.linkedin.com/in/andersongnuchoa/" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="LinkedIn"><i class="icon-linkedin" aria-hidden="true"></i> LinkedIn</a>
-								<a href="https://twitter.com/andersonguchoa" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="Twitter"><i class="icon-twitter" aria-hidden="true"></i> Twitter</a>
+								<a href="https://x.com/andersonguchoa" target="_blank" rel="noopener noreferrer" class="hero-social-badge" aria-label="X (Twitter)"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> X</a>
 							</div>
 							<a href="/pt-BR/join.html" class="home-join-link">
 								<i class="icon-user" aria-hidden="true"></i> Trabalhe comigo
@@ -81,7 +81,7 @@ lang: pt-BR
 							<h3 class="hero-section-label"><i class="icon-star" aria-hidden="true"></i> {{ t.index.highlights_title }}</h3>
 							{% for item in site.data.profile.highlights %}
 							<div class="highlight-item">
-								<span class="highlight-icon">{{ item.icon }}</span>
+								<span class="highlight-icon">{% if item.icon contains "icon-" %}<i class="{{ item.icon }}" aria-hidden="true"></i>{% else %}{{ item.icon }}{% endif %}</span>
 								<div class="highlight-body">
 									<p class="highlight-title">{{ item.title }}{% if item.link %} <a href="{{ item.link }}" target="_blank" rel="noopener noreferrer">{{ item.link_text | escape }}</a>{% endif %}</p>
 									<p class="highlight-sub">{{ item.sub | escape }}</p>
@@ -95,6 +95,19 @@ lang: pt-BR
 		</section>
 
 		<!-- ── Selected Publications ─────────────────────────────────────── -->
+		{% capture bib_raw %}{% include UchoaPapers.bib %}{% endcapture %}
+		{% assign pub_count = bib_raw | split: '@' | size | minus: 1 %}
+		{% assign stu = site.data.students.ongoing %}
+		{% assign stu_count = stu.masters | size | plus: stu.undergraduate.size %}
+		{% assign m = site.data.profile.metrics %}
+		<section class="home-stats" aria-label="{{ t.index.stats_title }}">
+			<div class="home-stat"><span class="home-stat-value">{{ pub_count }}</span><span class="home-stat-label">{{ t.index.stats_pubs }}</span></div>
+			<div class="home-stat"><span class="home-stat-value">{{ m.citations }}</span><span class="home-stat-label">{{ t.index.stats_citations }}</span></div>
+			<div class="home-stat"><span class="home-stat-value">{{ m.h_index }}</span><span class="home-stat-label">{{ t.index.stats_hindex }}</span></div>
+			<div class="home-stat"><span class="home-stat-value">{{ stu_count }}</span><span class="home-stat-label">{{ t.index.stats_students }}</span></div>
+			<p class="home-stats-note">{{ t.index.stats_note }} {{ m.as_of }}</p>
+		</section>
+
 		<section class="home-pubs-section" id="home-pubs-section">
 			<div class="home-pubs-header">
 				<h2 class="home-pubs-title">
@@ -108,16 +121,16 @@ lang: pt-BR
 					<div class="home-pub-card-top">
 						<span class="home-pub-year">{{ pub.year | escape }}</span>
 						{% if pub.type == 'journal' %}
-						<span class="pub-badge pub-badge--journal">Journal</span>
+						<span class="pub-badge pub-badge--journal">{{ t.index.pub_journal }}</span>
 						{% elsif pub.type == 'conference' %}
-						<span class="pub-badge pub-badge--conf">Conference</span>
+						<span class="pub-badge pub-badge--conf">{{ t.index.pub_conf }}</span>
 						{% endif %}
 					</div>
 					<p class="home-pub-title">
 						{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}
 					</p>
 					<p class="home-pub-venue">{{ pub.venue | escape }}</p>
-					<p class="home-pub-authors">{{ pub.authors | escape }}</p>
+					<p class="home-pub-authors">{{ pub.authors | escape | replace: "A. Uchôa", "<strong>A. Uchôa</strong>" }}</p>
 					{% if pub.award %}
 					<p class="home-pub-award">🏆 {{ pub.award | escape }}</p>
 					{% endif %}
@@ -201,13 +214,11 @@ lang: pt-BR
 			pubs.scrollIntoView({ behavior: 'smooth' });
 		});
 		function updateArrow() {
-			if (window.scrollY < 50) {
-				indicator.classList.remove('hidden');
-			} else {
-				indicator.classList.toggle('hidden', pubs.getBoundingClientRect().top <= window.innerHeight * 0.9);
-			}
+			indicator.classList.toggle('hidden', pubs.getBoundingClientRect().top <= window.innerHeight * 0.9);
 		}
 		window.addEventListener('scroll', updateArrow, { passive: true });
+		window.addEventListener('resize', updateArrow);
+		updateArrow();
 	}
 	document.querySelectorAll('.copy-email-btn').forEach(function (btn) {
 		btn.addEventListener('click', function () {

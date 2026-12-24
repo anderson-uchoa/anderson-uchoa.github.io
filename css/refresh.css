@@ -1,0 +1,269 @@
+/* ==========================================================================
+   Visual refresh — loaded after style.css
+   ========================================================================== */
+
+/* ── Publication type badges (were missing) ───────────────────────────── */
+.pub-badge {
+	display: inline-block;
+	padding: 2px 9px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.3px;
+	text-transform: uppercase;
+	line-height: 1.6;
+}
+.pub-badge--journal  { background: #e8f8f0; color: #1a7a4a; }
+.pub-badge--conf     { background: #eef0fe; color: #3b4bb8; }
+.pub-badge--preprint { background: #fff5d6; color: #8a6200; }
+html.dark-mode .pub-badge--journal  { background: #173a2b; color: #7fd6a8; }
+html.dark-mode .pub-badge--conf     { background: #252c55; color: #a9b4f5; }
+html.dark-mode .pub-badge--preprint { background: #3d3214; color: #f0cf73; }
+
+.home-pub-card-top { display: flex; align-items: center; gap: 8px; }
+.home-pub-authors strong { color: #1a2744; font-weight: 700; }
+html.dark-mode .home-pub-authors strong { color: #e0e8f8; }
+
+/* ── Lighter card accents ──────────────────────────────────────────────── */
+.home-pub-card { border-left: 1px solid #dde5f0 !important; border-top: 3px solid #1a2744 !important; }
+html.dark-mode .home-pub-card { border-left-color: #2d3a50 !important; border-top-color: #5b9bd5 !important; }
+
+/* ── Highlights: icon font instead of emoji ───────────────────────────── */
+.highlight-icon i {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+	height: 30px;
+	border-radius: 8px;
+	background: #eef3fb;
+	color: #1a56a0;
+	font-size: 15px;
+}
+html.dark-mode .highlight-icon i { background: #253550; color: #7db5e8; }
+
+/* ── Copy-email button ─────────────────────────────────────────────────── */
+.copy-email-btn i { font-size: 12px; }
+
+/* ── Stats strip on the home page ──────────────────────────────────────── */
+.home-stats {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 12px;
+	margin: 4px 0 28px;
+}
+.home-stat {
+	background: #fff;
+	border: 1px solid #dde5f0;
+	border-radius: 12px;
+	padding: 14px 12px;
+	text-align: center;
+}
+.home-stat-value {
+	display: block;
+	font-family: 'Raleway', sans-serif;
+	font-size: 26px;
+	font-weight: 800;
+	color: #1a2744;
+	line-height: 1.1;
+}
+.home-stat-label {
+	display: block;
+	margin-top: 4px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+	text-transform: uppercase;
+	color: #6b7a90;
+}
+.home-stats-note { grid-column: 1 / -1; margin: -4px 0 0; text-align: right; font-size: 11px; color: #8a96a8; }
+@media (max-width: 767px) { .home-stats { grid-template-columns: repeat(2, 1fr); } }
+html.dark-mode .home-stat { background: #1a2235; border-color: #2d3a50; }
+html.dark-mode .home-stat-value { color: #e0e8f8; }
+html.dark-mode .home-stat-label { color: #8a9ab5; }
+
+/* ── Mobile: stack positions/education (was overflowing horizontally) ─── */
+@media (max-width: 991px) {
+	.home-timeline-row { flex-direction: column; }
+}
+
+/* ── Mobile: side padding for the bio column ───────────────────────────── */
+@media (max-width: 767px) {
+	.home-hero-right { padding-left: 16px; padding-right: 16px; }
+}
+
+/* ── Lining (same-height) figures everywhere — Raleway defaults to old-style ── */
+html, body, h1, h2, h3, h4, h5, h6, input, button, select, textarea {
+	font-variant-numeric: lining-nums;
+	font-feature-settings: "lnum" 1;
+}
+
+/* ── X (formerly Twitter) logo — Font Awesome 3 has no glyph for it ───── */
+.icon-x { width: 0.9em; height: 0.9em; vertical-align: -0.1em; display: inline-block; }
+
+/* ── Icons missing from Font Awesome 3, drawn with CSS masks ─────────────
+   Both inherit the text colour, like the icon-font glyphs around them.   */
+.icon-scholar:before,
+.icon-graduation-cap:before {
+	content: "";
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	vertical-align: -0.125em;
+	background-color: currentColor;
+	-webkit-mask: var(--icon) center / contain no-repeat;
+	        mask: var(--icon) center / contain no-repeat;
+}
+/* Google Scholar logo */
+.icon-scholar:before {
+	--icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z'/%3E%3C/svg%3E");
+}
+/* Mortarboard */
+.icon-graduation-cap:before {
+	--icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z'/%3E%3C/svg%3E");
+}
+
+/* ==========================================================================
+   Dark mode — contrast fixes
+   ========================================================================== */
+
+/* Teaching: past courses were faded to 60% and nearly unreadable */
+html.dark-mode .teaching-card--past {
+	opacity: 1;
+	background: #1a2235;
+	border-color: #2d3a50;
+	border-top-color: #4a5a78;          /* still distinguishable from current (blue) */
+}
+html.dark-mode .teaching-card--past .teaching-card-title { color: #d0dcf0; }
+html.dark-mode .teaching-card--past .teaching-sem-badge  { background: #24304a; color: #a8b8d0; }
+html.dark-mode .teaching-code,
+html.dark-mode .teaching-card-level,
+html.dark-mode .teaching-sem        { color: #8fa0bb; }
+
+/* Institution / event logos: keep a white tile so dark logos stay visible */
+html.dark-mode .exp-card-logo,
+html.dark-mode .award-card-sq-logo { background: #fff; border-color: #3a4a66; }
+
+/* Stat-card captions (Awards, Research, Students, Teaching, Services) */
+html.dark-mode .award-summary-label { color: #9aaac4; }
+
+/* Students: "Title to be defined" and detail lines */
+html.dark-mode .student-title-line--tbd { color: #7d8ca6; }
+html.dark-mode .student-meta-line       { color: #8fa0bb; }
+
+/* Collaboration network: node names */
+html.dark-mode .nlabel-first,
+html.dark-mode .nlabel-last { fill: #b8c6dc; }
+/* body prefix: collaboration.html's own <style> loads after this file */
+html.dark-mode body .collab-summary,
+html.dark-mode body .collab-legend,
+html.dark-mode body .legend-scale-label,
+html.dark-mode body .legend-hint { color: #8fa0bb; }
+html.dark-mode body .legend-scale-svg text { fill: #9aaac4 !important; }
+
+/* ==========================================================================
+   Services — grouped by venue
+   ========================================================================== */
+.award-summary-icon i { font-size: 22px; color: #1a56a0; }
+html.dark-mode .award-summary-icon i { color: #7db5e8; }
+
+.srv-highlights {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 12px;
+	margin: 0 0 32px;
+}
+.srv-highlight {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 14px 16px;
+	background: #fffaf0;
+	border: 1px solid #f1e3bf;
+	border-radius: 12px;
+}
+.srv-highlight-icon i {
+	display: inline-flex; align-items: center; justify-content: center;
+	width: 38px; height: 38px; border-radius: 10px;
+	background: #fff0c7; color: #a07000; font-size: 18px;
+}
+.srv-highlight-title { margin: 0; font-weight: 700; color: #1a2744; font-size: 15px; }
+.srv-highlight-sub   { margin: 2px 0 0; color: #5a6475; font-size: 13px; }
+html.dark-mode .srv-highlight        { background: #231e10; border-color: #3d3418; }
+html.dark-mode .srv-highlight-icon i { background: #3d3214; color: #f0cf73; }
+html.dark-mode .srv-highlight-title  { color: #e0e8f8; }
+html.dark-mode .srv-highlight-sub    { color: #b0bdd0; }
+
+.srv-section-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 16px; }
+.srv-section-head .section-title { flex: 1 1 100%; }
+.srv-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: -4px 0 18px; }
+.srv-filter {
+	border: 1px solid #dde5f0; background: #fff; color: #1a2744;
+	font-size: 12.5px; font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
+	transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.srv-filter:hover { background: #eef3fb; }
+.srv-filter.is-active { background: #1a2744; border-color: #1a2744; color: #fff; }
+html.dark-mode .srv-filter           { background: #1a2235; border-color: #2d3a50; color: #c8d4e8; }
+html.dark-mode .srv-filter:hover     { background: #253550; }
+html.dark-mode .srv-filter.is-active { background: #5b9bd5; border-color: #5b9bd5; color: #0d1422; }
+
+.service-subsection-title i { margin-right: 4px; }
+.srv-sub-count { font-weight: 600; color: #9aa5b5; text-transform: none; letter-spacing: 0; }
+.srv-sub-spaced { margin-top: 28px !important; }
+
+.srv-venues {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	gap: 12px;
+	margin-top: 12px;
+}
+.srv-venue {
+	background: #fff;
+	border: 1px solid #dde5f0;
+	border-radius: 12px;
+	padding: 14px 16px;
+	transition: box-shadow 0.15s, transform 0.15s;
+}
+.srv-venue:hover { box-shadow: 0 4px 16px rgba(26,39,68,0.09); transform: translateY(-1px); }
+.srv-venue-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.srv-venue-acr {
+	font-family: 'Raleway', sans-serif; font-weight: 800; font-size: 18px; color: #1a2744;
+}
+.srv-award {
+	font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+	background: #fff5d6; color: #8a6000;
+}
+.srv-venue-name { margin: 2px 0 10px; font-size: 13px; color: #6b7a90; line-height: 1.45; }
+.srv-venue-role { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 6px 0; border-top: 1px dashed #e6ebf2; }
+.srv-years { display: flex; flex-wrap: wrap; gap: 4px; }
+.srv-year {
+	font-size: 11.5px; font-weight: 700; color: #4a5568;
+	background: #f2f5f9; border-radius: 6px; padding: 1px 7px;
+}
+.srv-empty { color: #8a96a8; font-style: italic; margin-top: 12px; }
+
+html.dark-mode .srv-venue      { background: #1a2235; border-color: #2d3a50; }
+html.dark-mode .srv-venue-acr  { color: #e0e8f8; }
+html.dark-mode .srv-venue-name { color: #9aaac4; }
+html.dark-mode .srv-venue-role { border-top-color: #2d3a50; }
+html.dark-mode .srv-year       { background: #24304a; color: #c8d4e8; }
+html.dark-mode .srv-award      { background: #3d3214; color: #f0cf73; }
+html.dark-mode .srv-sub-count  { color: #7d8ca6; }
+
+.srv-journals-intro { color: #6b7a90; font-size: 13.5px; margin: 0 0 10px; }
+.srv-journals { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.srv-journal {
+	display: flex; align-items: baseline; gap: 10px;
+	background: #f7f9fc; border: 1px solid #dde5f0; border-radius: 10px; padding: 10px 14px;
+}
+.srv-journal-acr  { font-family: 'Raleway', sans-serif; font-weight: 800; color: #1a2744; min-width: 52px; }
+.srv-journal-name { font-size: 13px; color: #5a6475; }
+html.dark-mode .srv-journal      { background: #1a2235; border-color: #2d3a50; }
+html.dark-mode .srv-journal-acr  { color: #e0e8f8; }
+html.dark-mode .srv-journal-name { color: #9aaac4; }
+
+@media (max-width: 767px) {
+	.srv-venues { grid-template-columns: 1fr; }
+}
+html.dark-mode .srv-role--co { background: #252b40; color: #a8b4d0; }

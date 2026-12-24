@@ -1,15 +1,21 @@
+# Update by hand from Google Scholar (no public API)
+metrics:
+  citations: 1065
+  h_index: 15
+  as_of: "12/2026"
+
 highlights:
-  - icon: "⭐"
+  - icon: "icon-star"
     title: "Distinguished Reviewer —"
     link: "https://conf.researchr.org/home/icse-2026"
     link_text: "ICSE 2026"
     sub: "Recognized in the Artifact Evaluation track of the International Conference on Software Engineering."
-  - icon: "🎓"
+  - icon: "icon-certificate"
     title: "CNPq Postdoctoral Fellowship Abroad"
     link: "https://www.ncsu.edu/"
     link_text: ""
     sub: "Postdoctoral research at North Carolina State University, Mar–Nov 2026."
-  - icon: "🥇"
+  - icon: "icon-trophy"
     title: "1st Place — CTCCSI/SBSI 2026"
     link: "awards.html"
     link_text: ""

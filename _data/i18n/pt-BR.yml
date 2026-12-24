@@ -34,6 +34,14 @@ index:
   collab_title: "Vamos colaborar!"
   collab_text: "Estou sempre aberto a novas colaborações de pesquisa, oportunidades de visita e projetos conjuntos em Engenharia de Software e Desenvolvimento Assistido por IA."
   collab_btn: "Entre em contato"
+  stats_title: "Pesquisa em números"
+  stats_pubs: "Publicações"
+  stats_citations: "Citações"
+  stats_hindex: "Índice h"
+  stats_students: "Orientandos atuais"
+  stats_note: "Citações e índice h: Google Scholar,"
+  pub_journal: "Periódico"
+  pub_conf: "Conferência"
   selected_pubs: "Publicações Selecionadas"
   view_all_pubs: "Ver todas as publicações"
   pubs_with: "com"
@@ -51,9 +59,9 @@ index:
     Minha pesquisa foca em engenharia de software empírica, evolução e manutenção de software,
     fatores humanos, ferramentas de desenvolvimento inteligentes e a interação entre sistemas de software
     e ambientes intensivos em dados.
-    Obtive meu Doutorado em Engenharia de Software pela <a href="https://www.puc-rio.br" target="_blank" rel="noopener noreferrer">PUC-Rio</a> (2021),
-    meu Mestrado pela <a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">UFC</a> (2016),
-    desenvolvido em cooperação com a <a href="https://www.di.uniroma1.it/" target="_blank" rel="noopener noreferrer">Sapienza University of Rome</a>, Itália.
+    Obtive meu Doutorado (2021) e Mestrado (2019) em Engenharia de Software pela <a href="https://www.puc-rio.br" target="_blank" rel="noopener noreferrer">PUC-Rio</a>,
+    e minha Graduação em Engenharia de Software pela <a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">UFC</a> (2016),
+    desenvolvida em cooperação com a <a href="https://www.di.uniroma1.it/" target="_blank" rel="noopener noreferrer">Sapienza University of Rome</a>, Itália.
   bio_3: >
     Colaboro ativamente com pesquisadores do Brasil e do exterior,
     incluindo parcerias no Reino Unido e engajamento contínuo com instituições nos EUA.
@@ -148,6 +156,26 @@ students:
   label_with: "com"
 
 services:
+  stat_venues: "Eventos"
+  stat_participations: "Participações"
+  stat_since: "Revisando desde"
+  intl_title: "Internacional"
+  br_title: "Eventos brasileiros"
+  venues_word: "eventos"
+  filter_label: "Filtrar por função"
+  filter_all: "Todos"
+  filter_empty: "Nenhum evento para esta função."
+  filter_roles: [pc, aec, ideas, tools, co]
+  journals_text: "Revisor de:"
+  roles:
+    pc: "Membro de PC"
+    aec: "Avaliação de Artefatos"
+    shadow: "Shadow PC"
+    co: "Correvisor"
+    ideas: "Insightful Ideas"
+    tools: "Comitê de Ferramentas"
+    showcase: "Data & Tool Showcase"
+    chair: "TPC Chair"
   title: "Serviços à Comunidade"
   subtitle: "Meu histórico de contribuições à comunidade de pesquisa em engenharia de software."
   summary_international: "Participações Internacionais"
