@@ -30,7 +30,7 @@ conferences:
       name: "47th International Conference on Software Engineering (ICSE)"
       role: aec
     - year: 2025
-      name: "19th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)"
+      name: "18th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)"
       role: pc
     - year: 2024
       name: "46th International Conference on Software Engineering (ICSE)"
@@ -107,7 +107,7 @@ conferences:
       name: "XXIV Brazilian Symposium on Software Quality (SBQS)"
       role: pc
     - year: 2025
-      name: "21st Brazilian Symposium on Information Systems (SBSI)"
+      name: "XXI Brazilian Symposium on Information Systems (SBSI)"
       role: pc
     - year: 2024
       name: "9th Workshop on Social, Human and Economic Aspects of Software (WHASES)"
@@ -119,7 +119,7 @@ conferences:
       name: "XII Escola Regional de Computação do Ceará, Maranhão e Piauí (ERCEMAPI)"
       role: pc
     - year: 2024
-      name: "9th Brazilian Software Quality Symposium (SBQS)"
+      name: "XXIII Brazilian Symposium on Software Quality (SBQS)"
       role: pc
     - year: 2023
       name: "11th Workshop on Software Visualization, Evolution and Maintenance (VEM)"
