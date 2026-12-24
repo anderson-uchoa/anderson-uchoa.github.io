@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Anderson Uchôa — Pesquisador em Engenharia de Software | UFC & NC State"
-description: "Anderson Uchôa é pesquisador e Professor de Engenharia de Software na UFC (Brasil) e Pesquisador de Pós-Doutorado na NC State University. Coordenador do RESET Lab."
-keywords: "anderson uchoa, anderson uchôa, engenharia de software, engenharia de software empírica, mineração de repositórios, UFC, NC State, RESET Lab, PUC-Rio"
+title: "Anderson Uchôa — Pesquisador em Engenharia de Software | UFC"
+description: "Anderson Uchôa é pesquisador e Professor de Engenharia de Software na UFC (Brasil). Coordenador do RESET Lab."
+keywords: "anderson uchoa, anderson uchôa, engenharia de software, engenharia de software empírica, mineração de repositórios, UFC, RESET Lab, PUC-Rio"
 canonical: "https://anderson-uchoa.github.io/pt-BR/"
 og_title: "Anderson Uchôa — Pesquisador em Engenharia de Software"
-og_description: "Professor na UFC (Brasil) e Pesquisador de Pós-Doutorado na NC State. Coordenador do RESET Lab."
-twitter_description: "Professor na UFC (Brasil) e Pesquisador de Pós-Doutorado na NC State. Coordenador do RESET Lab."
+og_description: "Professor na UFC (Brasil). Coordenador do RESET Lab."
+twitter_description: "Professor na UFC (Brasil). Coordenador do RESET Lab."
 active: about
 lang: pt-BR
 ---
@@ -25,10 +25,6 @@ lang: pt-BR
 						<img src="/img/personal/me.jpeg" alt="Anderson Uchôa" class="home-id-photo">
 						<div class="home-id-info">
 							<h1 class="home-id-name">Anderson Uchôa</h1>
-							<p class="home-id-role">
-								<strong>{{ t.footer.role_postdoc }}</strong><br>
-								<a href="https://www.ncsu.edu/" target="_blank" rel="noopener noreferrer">NC State University</a>
-							</p>
 							<p class="home-id-role">
 								<strong>{{ t.footer.role_prof }}</strong><br>
 								<a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">Universidade Federal do Ceará (UFC)</a>
@@ -121,7 +117,7 @@ lang: pt-BR
 						{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}
 					</p>
 					<p class="home-pub-venue">{{ pub.venue | escape }}</p>
-					<p class="home-pub-authors">{{ t.index.pubs_with }} {{ pub.authors | escape }}</p>
+					<p class="home-pub-authors">{{ pub.authors | escape }}</p>
 					{% if pub.award %}
 					<p class="home-pub-award">🏆 {{ pub.award | escape }}</p>
 					{% endif %}

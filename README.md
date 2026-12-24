@@ -1,6 +1,6 @@
 # anderson-uchoa.github.io
 
-Personal academic website of **Anderson Uchôa** — Software Engineering researcher at UFC & NC State.
+Personal academic website of **Anderson Uchôa** — Software Engineering researcher at UFC.
 
 Built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://pages.github.com/).
 

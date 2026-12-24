@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Anderson Uchôa — Software Engineering Researcher | UFC & NC State"
-description: "Anderson Uchôa is a Software Engineering researcher and Professor at UFC (Brazil) and Postdoctoral Researcher at NC State University. Head of the RESET Lab. Research: empirical SE, software evolution, mining software repositories, AI-assisted development."
-keywords: "anderson uchoa, anderson uchôa, software engineering, empirical software engineering, mining software repositories, code smells, refactoring, UFC, NC State, RESET Lab, PUC-Rio"
+title: "Anderson Uchôa — Software Engineering Researcher | UFC"
+description: "Anderson Uchôa is a Software Engineering researcher and Professor at UFC (Brazil). Head of the RESET Lab. Research: empirical SE, software evolution, mining software repositories, AI-assisted development."
+keywords: "anderson uchoa, anderson uchôa, software engineering, empirical software engineering, mining software repositories, code smells, refactoring, UFC, RESET Lab, PUC-Rio"
 canonical: "https://anderson-uchoa.github.io/"
 og_title: "Anderson Uchôa — Software Engineering Researcher"
-og_description: "Professor at UFC (Brazil) and Postdoctoral Researcher at NC State. Head of the RESET Lab. Research: empirical SE, software evolution, AI-assisted development."
-twitter_description: "Professor at UFC (Brazil) and Postdoctoral Researcher at NC State. Head of the RESET Lab."
+og_description: "Professor at UFC (Brazil). Head of the RESET Lab. Research: empirical SE, software evolution, AI-assisted development."
+twitter_description: "Professor at UFC (Brazil). Head of the RESET Lab."
 active: about
 lang: en
 ---
@@ -25,10 +25,6 @@ lang: en
 						<img src="/img/personal/me.jpeg" alt="Anderson Uchôa" class="home-id-photo">
 						<div class="home-id-info">
 							<h1 class="home-id-name">Anderson Uchôa</h1>
-							<p class="home-id-role">
-								<strong>Postdoctoral Researcher</strong><br>
-								<a href="https://www.ncsu.edu/" target="_blank" rel="noopener noreferrer">NC State University</a>
-							</p>
 							<p class="home-id-role">
 								<strong>Professor of Software Engineering</strong><br>
 								<a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">Federal University of Ceará (UFC)</a>
@@ -121,7 +117,7 @@ lang: en
 						{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title | escape }}</a>{% else %}{{ pub.title | escape }}{% endif %}
 					</p>
 					<p class="home-pub-venue">{{ pub.venue | escape }}</p>
-					<p class="home-pub-authors">{{ t.index.pubs_with }} {{ pub.authors | escape }}</p>
+					<p class="home-pub-authors">{{ pub.authors | escape }}</p>
 					{% if pub.award %}
 					<p class="home-pub-award">🏆 {{ pub.award | escape }}</p>
 					{% endif %}

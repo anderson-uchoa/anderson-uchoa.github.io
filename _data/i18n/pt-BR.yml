@@ -24,7 +24,7 @@ footer:
   role_prof: "Professor de Engenharia de Software"
   built_with: "Construído com"
   hosted_on: "Hospedado no"
-  tagline: "Pesquisador em Engenharia de Software · UFC & NC State"
+  tagline: "Pesquisador em Engenharia de Software · UFC"
 
 index:
   about_label: "Sobre Mim"
@@ -46,6 +46,7 @@ index:
     Sou pesquisador e Professor de Engenharia de Software na
     <a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">Universidade Federal do Ceará (UFC)</a>, Brasil,
     e coordenador do <a href="https://reset-ufc.github.io/" target="_blank" rel="noopener noreferrer">RESET Lab</a>.
+    De março a novembro de 2026, fui Pesquisador de Pós-Doutorado na <a href="https://www.ncsu.edu/" target="_blank" rel="noopener noreferrer">North Carolina State University</a>, EUA.
   bio_2: >
     Minha pesquisa foca em engenharia de software empírica, evolução e manutenção de software,
     fatores humanos, ferramentas de desenvolvimento inteligentes e a interação entre sistemas de software

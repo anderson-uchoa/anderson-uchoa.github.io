@@ -8,7 +8,7 @@ highlights:
     title: "CNPq Postdoctoral Fellowship Abroad"
     link: "https://www.ncsu.edu/"
     link_text: ""
-    sub: "Postdoctoral research at North Carolina State University, 2026–Present."
+    sub: "Postdoctoral research at North Carolina State University, Mar–Nov 2026."
   - icon: "🥇"
     title: "1st Place — CTCCSI/SBSI 2026"
     link: "awards.html"
@@ -24,14 +24,6 @@ interests:
   - "CI/CD Security Automation"
 
 positions:
-  - logo: "/img/logo-NC-State-University.png"
-    logo_alt: "NC State University"
-    period: "2026 – Present"
-    title: "Postdoctoral Researcher"
-    institution: "North Carolina State University"
-    department: "Dept. of Computer Science"
-    location: "Raleigh, NC, USA"
-
   - logo: "/img/logo_ufc.png"
     logo_alt: "UFC"
     period: "2021 – Present"
@@ -39,6 +31,14 @@ positions:
     institution: "Federal University of Ceará (UFC)"
     department: "Campus de Itapajé"
     location: "Ceará, Brazil"
+
+  - logo: "/img/logo-NC-State-University.png"
+    logo_alt: "NC State University"
+    period: "Mar 2026 – Nov 2026"
+    title: "Postdoctoral Researcher"
+    institution: "North Carolina State University"
+    department: "Dept. of Computer Science"
+    location: "Raleigh, NC, USA"
 
   - logo: "/img/logo_ufrj.png"
     logo_alt: "UFRJ"

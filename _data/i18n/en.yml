@@ -24,7 +24,7 @@ footer:
   get_in_touch: "Get in Touch"
   academic_profiles: "Academic Profiles"
   navigation: "Navigation"
-  tagline: "Software Engineering Researcher · UFC & NC State"
+  tagline: "Software Engineering Researcher · UFC"
 
 index:
   about_label: "About Me"
@@ -46,7 +46,7 @@ index:
     I am a Software Engineering researcher and Professor at the
     <a href="https://www.ufc.br/" target="_blank" rel="noopener noreferrer">Federal University of Ceará (UFC)</a>, Brazil,
     and Head of the <a href="https://reset-ufc.github.io/" target="_blank" rel="noopener noreferrer">RESET Lab</a>.
-    I am currently a Postdoctoral Researcher at <a href="https://www.ncsu.edu/" target="_blank" rel="noopener noreferrer">North Carolina State University</a>.
+    From March to November 2026, I was a Postdoctoral Researcher at <a href="https://www.ncsu.edu/" target="_blank" rel="noopener noreferrer">North Carolina State University</a>, USA.
   bio_2: >
     My research focuses on empirical software engineering, software evolution and maintenance,
     human factors, CI/CD security automation, and AI-assisted development.
