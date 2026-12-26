@@ -78,13 +78,15 @@ lang: en
 							</div>
 						</div>
 						<div class="hero-section-col">
-							<h3 class="hero-section-label"><i class="icon-star" aria-hidden="true"></i> {{ t.index.highlights_title }}</h3>
-							{% for item in site.data.profile.highlights %}
-							<div class="highlight-item">
-								<span class="highlight-icon">{% if item.icon contains "icon-" %}<i class="{{ item.icon }}" aria-hidden="true"></i>{% else %}{{ item.icon }}{% endif %}</span>
+							<h3 class="hero-section-label"><i class="icon-bullhorn" aria-hidden="true"></i> {{ t.index.news_title }}</h3>
+							{% for n in site.data.news limit: 3 %}
+							{% assign parts = n.date | split: "-" %}
+							{% assign mi = parts[1] | plus: 0 | minus: 1 %}
+							<div class="highlight-item news-highlight">
+								<span class="highlight-icon"><i class="{% case n.type %}{% when 'award' %}icon-trophy{% when 'position' %}icon-briefcase{% else %}icon-file-text{% endcase %}" aria-hidden="true"></i></span>
 								<div class="highlight-body">
-									<p class="highlight-title">{{ item.title }}{% if item.link %} <a href="{{ item.link }}" target="_blank" rel="noopener noreferrer">{{ item.link_text | escape }}</a>{% endif %}</p>
-									<p class="highlight-sub">{{ item.sub | escape }}</p>
+									<p class="highlight-title">{% if n.link %}{% assign href = n.link %}<a href="{{ href }}">{{ n.text_en }}</a>{% else %}{{ n.text_en }}{% endif %}</p>
+									<p class="highlight-sub">{{ t.months[mi] }} {{ parts[0] }}</p>
 								</div>
 							</div>
 							{% endfor %}
@@ -139,6 +141,7 @@ lang: en
 				{% endfor %}
 			</div>
 		</section>
+
 
 		<!-- ── Academic Positions + Education (cards) ───────────────────── -->
 		<div class="row home-timeline-row" id="academic-background">

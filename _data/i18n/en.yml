@@ -42,6 +42,7 @@ index:
   stats_note: "Citations and h-index: Google Scholar,"
   pub_journal: "Journal"
   pub_conf: "Conference"
+  news_title: "News"
   selected_pubs: "Selected Publications"
   view_all_pubs: "View all publications"
   pubs_with: "with"
@@ -189,3 +190,5 @@ services:
   section_journals: "Journals"
   pc_member: PC Member
   reviewer: Reviewer
+
+months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]

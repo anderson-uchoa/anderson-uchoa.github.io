@@ -153,8 +153,8 @@
       data about the proposed solutions.
 
 - title: "Building a Non-Intrusive Bot to Monitor Incivility Traces in Pull Request Conversations"
-  status: ongoing
-  period: "2024 – Present"
+  status: completed
+  period: "2024 – 2025"
   coordinator: "Dr. Anderson Uchôa (UFC)"
   sponsor: "FUNCAP / PIBITI"
   tags: [incivility, pull requests, NLP, LLMs, open source software, bots]
@@ -182,8 +182,8 @@
       interactions, along with guidelines for the responsible use of the bot.
 
 - title: "Investigating Security Automation in Continuous Integration of Machine Learning-Based Systems"
-  status: ongoing
-  period: "2024 – Present"
+  status: completed
+  period: "2024 – 2025"
   coordinator: "Dr. Anderson Uchôa (UFC)"
   sponsor: "CNPq / PIBIC"
   tags: [security automation, continuous integration, machine learning systems, CI/CD, vulnerabilities]

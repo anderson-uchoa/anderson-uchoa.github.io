@@ -42,6 +42,7 @@ index:
   stats_note: "Citações e índice h: Google Scholar,"
   pub_journal: "Periódico"
   pub_conf: "Conferência"
+  news_title: "Notícias"
   selected_pubs: "Publicações Selecionadas"
   view_all_pubs: "Ver todas as publicações"
   pubs_with: "com"
@@ -190,3 +191,5 @@ services:
   section_journals: "Periódicos"
   pc_member: Membro de PC
   reviewer: Revisor
+
+months: [jan., fev., mar., abr., mai., jun., jul., ago., set., out., nov., dez.]

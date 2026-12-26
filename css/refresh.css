@@ -267,3 +267,27 @@ html.dark-mode .srv-journal-name { color: #9aaac4; }
 	.srv-venues { grid-template-columns: 1fr; }
 }
 html.dark-mode .srv-role--co { background: #252b40; color: #a8b4d0; }
+
+/* ==========================================================================
+   Home — News in the hero, styled like the former highlights
+   ========================================================================== */
+.news-highlight .highlight-title { font-weight: 400; }
+.news-highlight .highlight-title strong { font-weight: 700; }
+.news-highlight .highlight-title a { color: inherit; text-decoration: none; }
+.news-highlight .highlight-title a:hover { color: #1a56a0; text-decoration: underline; }
+html.dark-mode .news-highlight .highlight-title a:hover { color: #7db5e8; }
+
+/* Mobile: compact id card — round avatar so name and role show on the first screen */
+@media (max-width: 767px) {
+	.home-id-photo {
+		width: 104px !important;
+		height: 104px !important;
+		margin: 20px auto 0;
+		border-radius: 50%;
+		border: 3px solid rgba(255,255,255,0.85);
+		object-position: center 20%;
+	}
+	.home-id-card { margin-top: 8px; background: #1a2744; }
+	html.dark-mode .home-id-card { background: #0f1a2e; }
+}
+
