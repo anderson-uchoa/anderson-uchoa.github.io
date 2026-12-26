@@ -144,6 +144,7 @@ students:
   summary_tcc: "Trabalhos de Conclusão"
   section_ongoing: "Orientações em Andamento"
   section_completed: "Orientações Concluídas"
+  subsection_phd: "Tese de Doutorado"
   subsection_masters: "Dissertação de Mestrado"
   subsection_ic: "Iniciação Científica"
   subsection_tcc: "Trabalho de Conclusão de Curso"

@@ -1,4 +1,12 @@
 ongoing:
+  phd:
+    - name: "Jose Eric Mesquita Coelho"
+      year_start: 2027
+      program: "Doutorado em Informática"
+      institution: "Pontifícia Universidade Católica do Rio de Janeiro"
+      role: co-advisor
+      with: "Alessandro Garcia"
+
   masters:
     - name: "José Mário Oliveira Patrício"
       year_start: 2026
@@ -10,11 +18,18 @@ ongoing:
 
     - name: "Nelson Felipe Andrade Araújo"
       year_start: 2026
-      program: "Mestrado em Ciências da Computação"
+      program: "Mestrado em Ciência da Computação"
       institution: "Universidade Federal do Ceará"
       funding: "CAPES"
       role: co-advisor
       with: "Lincoln Rocha"
+
+    - name: "Francisco Antonio Dantas de Sousa"
+      year_start: 2026
+      program: "Mestrado em Ciência da Computação"
+      institution: "Universidade Federal de Campina Grande"
+      role: co-advisor
+      with: "Rohit Gheyi"
 
     - name: "Jose Eric Mesquita Coelho"
       year_start: 2025
@@ -25,14 +40,14 @@ ongoing:
 
     - name: "Matheus Feitosa de Oliveira Rabelo"
       year_start: 2025
-      program: "Mestrado em Ciências da Computação"
+      program: "Mestrado em Ciência da Computação"
       institution: "Universidade Federal do Ceará"
       role: co-advisor
       with: "Lincoln Rocha"
 
     - name: "Antonio Lucas Melo de Sousa"
       year_start: 2025
-      program: "Mestrado em Ciências da Computação"
+      program: "Mestrado em Ciência da Computação"
       institution: "Universidade Federal do Ceará"
       role: co-advisor
       with: "Lincoln Rocha"
@@ -46,36 +61,20 @@ ongoing:
       with: "Juliana Alves Pereira"
 
   undergraduate:
-    - name: "Silas Eufrásio da Silva"
-      title: "Promovendo Conversações Civilizadas em Ambientes de Desenvolvimento Colaborativo por Meio de Feedback Individual e Gamificação"
-      year_start: 2025
-      degree: "Graduando em Ciência de Dados"
-      institution: "Universidade Federal do Ceará"
-      funding: "FUNCAP"
-      role: advisor
-
-    - name: "Jhefferson Abrahão Alves Barbosa Souza"
-      title: "Promovendo Conversações Civilizadas em Ambientes de Desenvolvimento Colaborativo por Meio de Feedback Individual e Gamificação"
-      year_start: 2025
+    - name: "José Amauri Oliveira Patrício"
+      title: "Raciocínio Contrastivo para Identificação de Trade-offs entre Requisitos Não Funcionais na Revisão de Código"
+      year_start: 2027
       degree: "Graduando em Análise e Desenvolvimento de Sistemas"
       institution: "Universidade Federal do Ceará"
-      funding: "FUNCAP"
+      funding: "CNPq — INCT INES.IA"
       role: advisor
 
     - name: "Kevin Emmanuel Sousa Pontes"
-      title: "Investigando a Automação de Segurança em Arquivos de Configuração de Integração Contínua em Sistemas Com e Sem Aprendizado de Máquina"
-      year_start: 2025
+      title: "Tratamento de Exceções em Aplicações Baseadas em Agentes de Inteligência Artificial"
+      year_start: 2027
       degree: "Graduando em Ciência de Dados"
       institution: "Universidade Federal do Ceará"
-      funding: "CNPq"
-      role: advisor
-
-    - name: "José Levy Rodrigues da Silva"
-      title: "SP4Dev: Segurança e Privacidade em Software: Estratégias de Automação e Práticas de Desenvolvimento"
-      year_start: 2025
-      degree: "Graduando em Análise e Desenvolvimento de Sistemas"
-      institution: "Universidade Federal do Ceará"
-      funding: "FUNCAP"
+      funding: "CNPq — INCT INES.IA"
       role: advisor
 
 completed:
@@ -83,7 +82,7 @@ completed:
     - name: "Darwin de Oliveira Pinheiro"
       title: "Measuring Trivial and Non-Trivial Refactorings: A Predictive Analysis and Index Proposal"
       year: 2024
-      program: "Mestrado em Ciências da Computação"
+      program: "Mestrado em Ciência da Computação"
       institution: "Universidade Federal do Ceará"
       role: co-advisor
       with: "Carla Ilane Moreira Bezerra"
@@ -127,6 +126,38 @@ completed:
       with: "Marcelo Martins da Silva"
 
   undergraduate:
+    - name: "Silas Eufrásio da Silva"
+      title: "Promovendo Conversações Civilizadas em Ambientes de Desenvolvimento Colaborativo por Meio de Feedback Individual e Gamificação"
+      year: 2026
+      degree: "Graduando em Ciência de Dados"
+      institution: "Universidade Federal do Ceará"
+      funding: "FUNCAP"
+      role: advisor
+
+    - name: "Jhefferson Abrahão Alves Barbosa Souza"
+      title: "Promovendo Conversações Civilizadas em Ambientes de Desenvolvimento Colaborativo por Meio de Feedback Individual e Gamificação"
+      year: 2026
+      degree: "Graduando em Análise e Desenvolvimento de Sistemas"
+      institution: "Universidade Federal do Ceará"
+      funding: "FUNCAP"
+      role: advisor
+
+    - name: "Kevin Emmanuel Sousa Pontes"
+      title: "Investigando a Automação de Segurança em Arquivos de Configuração de Integração Contínua em Sistemas Com e Sem Aprendizado de Máquina"
+      year: 2026
+      degree: "Graduando em Ciência de Dados"
+      institution: "Universidade Federal do Ceará"
+      funding: "CNPq"
+      role: advisor
+
+    - name: "José Levy Rodrigues da Silva"
+      title: "SP4Dev: Segurança e Privacidade em Software: Estratégias de Automação e Práticas de Desenvolvimento"
+      year: 2026
+      degree: "Graduando em Análise e Desenvolvimento de Sistemas"
+      institution: "Universidade Federal do Ceará"
+      funding: "FUNCAP"
+      role: advisor
+
     - name: "Nelson Felipe Andrade Araújo"
       title: "Investigando a Automação de Segurança na Integração Contínua de Sistemas Baseados em Aprendizado de Máquina"
       year: 2024
@@ -176,14 +207,14 @@ completed:
       role: advisor
 
     - name: "Pedro Jonnathan Matos de Sousa"
-      title: "Um Estudo Exploratória sobre a Percepção de Desenvolvedores sobre Mal Cheiros de Código em Sistemas Habilitados por Inteligência Artificial"
+      title: "Um Estudo Exploratório sobre a Percepção de Desenvolvedores sobre Mal Cheiros de Código em Sistemas Habilitados por Inteligência Artificial"
       year: 2022
       degree: "Graduando em Análise e Desenvolvimento de Sistemas"
       institution: "Universidade Federal do Ceará"
       role: advisor
 
     - name: "Carlos Eduardo Teles Alencar"
-      title: "Um Estudo Exploratória sobre a Percepção de Desenvolvedores sobre Mal Cheiros de Código em Sistemas Habilitados por Inteligência Artificial"
+      title: "Um Estudo Exploratório sobre a Percepção de Desenvolvedores sobre Mal Cheiros de Código em Sistemas Habilitados por Inteligência Artificial"
       year: 2022
       degree: "Graduando em Ciência de Dados"
       institution: "Universidade Federal do Ceará"

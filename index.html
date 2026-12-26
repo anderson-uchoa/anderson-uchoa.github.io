@@ -98,7 +98,8 @@ lang: en
 		{% capture bib_raw %}{% include UchoaPapers.bib %}{% endcapture %}
 		{% assign pub_count = bib_raw | split: '@' | size | minus: 1 %}
 		{% assign stu = site.data.students.ongoing %}
-		{% assign stu_count = stu.masters | size | plus: stu.undergraduate.size %}
+		{% assign stu_people = stu.phd | concat: stu.masters | concat: stu.undergraduate | map: "name" | uniq %}
+		{% assign stu_count = stu_people | size %}
 		{% assign m = site.data.profile.metrics %}
 		<section class="home-stats" aria-label="{{ t.index.stats_title }}">
 			<div class="home-stat"><span class="home-stat-value">{{ pub_count }}</span><span class="home-stat-label">{{ t.index.stats_pubs }}</span></div>
